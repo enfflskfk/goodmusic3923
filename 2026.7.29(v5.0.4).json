@@ -71,63 +71,68 @@
                     },
                     "모드정의": {
                         "일반": {
-                            "이름": "일반 모드 (Android 15 / sw.js_data)",
+                            "이름": "일반 모드 (VISIONOS 1.02 / 4K+Opus+M4A+HLS)",
                             "단계": [
                                 {
                                     "이름": "1단계: 보안 토큰 발급 (visitor_id)",
-                                    "주소": "https://youtubei.googleapis.com/youtubei/v1/visitor_id?prettyPrint=false",
+                                    "주소": "https://www.youtube.com/youtubei/v1/visitor_id?prettyPrint=false",
                                     "메서드": "POST",
                                     "헤더": {
-                                        "User-Agent": "com.google.visionos.youtube/1.02(RealityDevice14,1; U; CPU visionOS 25_6_0 like Mac OS X; GB)",
+                                        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 15_7_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15",
                                         "Content-Type": "application/json",
+                                        "X-YouTube-Client-Name": "101",
+                                        "X-YouTube-Client-Version": "1.02",
                                         "X-Goog-Api-Format-Version": "2"
                                     },
-                                    "Payload": "{'context': {'client': {'clientName': 'VISIONOS','clientVersion': '1.02','clientScreen': 'WATCH','platform': 'MOBILE','deviceMake': 'Apple','deviceModel': 'RealityDevice14,1','osName': 'visionOS','osVersion': '25.6.0.23O471','hl':'en','gl':'US','utcOffsetMinutes': 0},'request': {'internalExperimentFlags': [],'useSsl': true},'user': {'lockedSafetyMode': false}}}",
+                                    "Payload": "{'context':{'client':{'clientName':'VISIONOS','clientVersion':'1.02','deviceMake':'Apple','deviceModel':'RealityDevice17,1','osName':'visionOS','osVersion':'26.5.23O471','hl':'en','gl':'US','timeZone':'UTC','utcOffsetMinutes':0},'request':{'internalExperimentFlags':[],'useSsl':true},'user':{'lockedSafetyMode':false}}}",
                                     "추출키": "visitorData"
                                 },
                                 {
-                                    "이름": "2단계: 데이터 요청 (Reel Watch)",
-                                    "주소": "https://youtubei.googleapis.com/youtubei/v1/player?prettyPrint=false&id=<<videoId>>",
+                                    "이름": "2단계: 데이터 요청 (VISIONOS Player)",
+                                    "주소": "https://www.youtube.com/youtubei/v1/player?prettyPrint=false",
                                     "메서드": "POST",
                                     "헤더": {
-                                        "User-Agent": "com.google.visionos.youtube/1.02(RealityDevice14,1; U; CPU visionOS 25_6_0 like Mac OS X; GB)",
+                                        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 15_7_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15",
                                         "X-Goog-Visitor-Id": "<<visitorData>>",
+                                        "X-YouTube-Client-Name": "101",
+                                        "X-YouTube-Client-Version": "1.02",
                                         "Content-Type": "application/json",
                                         "X-Goog-Api-Format-Version": "2"
                                     },
-                                    "Payload": "{'context':{'client':{'clientName':'VISIONOS','clientVersion':'1.02','clientScreen':'WATCH','platform':'MOBILE','visitorData':'<<visitorData>>','deviceMake':'Apple','deviceModel':'RealityDevice14,1','osName':'visionOS','osVersion':'25.6.0.23O471','hl':'en','gl':'US','utcOffsetMinutes':0},'request':{'internalExperimentFlags':[],'useSsl':true},'user':{'lockedSafetyMode':false}},'videoId':'<<videoId>>','cpn':'I-CWuuQ0eVrXzbyM','contentCheckOk':true,'racyCheckOk':true}"
+                                    "Payload": "{'context':{'client':{'clientName':'VISIONOS','clientVersion':'1.02','visitorData':'<<visitorData>>','deviceMake':'Apple','deviceModel':'RealityDevice17,1','osName':'visionOS','osVersion':'26.5.23O471','hl':'<<hl>>','gl':'<<gl>>','timeZone':'UTC','utcOffsetMinutes':0},'request':{'internalExperimentFlags':[],'useSsl':true},'user':{'lockedSafetyMode':false}},'videoId':'<<videoId>>','contentCheckOk':true,'racyCheckOk':true}"
                                 }
                             ]
                         },
                         "확장": {
-                            "이름": "확장 모드 (Android 16 / SDK 36)",
+                            "이름": "확장 모드 (IOS_PRODUCER 0.147.945 / 아동용 포함 H.264+M4A+HLS)",
                             "단계": [
                                 {
                                     "이름": "1단계: 보안 토큰 발급 (visitor_id)",
-                                    "주소": "https://youtubei.googleapis.com/youtubei/v1/visitor_id?prettyPrint=false",
+                                    "주소": "https://www.youtube.com/youtubei/v1/visitor_id?prettyPrint=false",
                                     "메서드": "POST",
                                     "헤더": {
-                                        "User-Agent": "com.google.ios.youtube/20.10.4 (iPhone16,2; U; CPU iOS 18_3_2 like Mac OS X;)",
+                                        "User-Agent": "com.google.ios.youtubeproducer/0.147.945 (iPhone16,2; U; CPU iOS 18_3_2 like Mac OS X;)",
                                         "Content-Type": "application/json",
+                                        "X-YouTube-Client-Name": "92",
+                                        "X-YouTube-Client-Version": "0.147.945",
                                         "X-Goog-Api-Format-Version": "2"
                                     },
-                                    "Payload": "{'context': {'client': {'clientName': 'VISIONOS','clientVersion': '1.02','clientScreen': 'WATCH','platform': 'MOBILE','deviceMake': 'Apple','deviceModel': 'RealityDevice14,1','osName': 'visionOS','osVersion': '25.6.0.23O471','hl':'en','gl':'US','utcOffsetMinutes': 0},'request': {'internalExperimentFlags': [],'useSsl': true},'user': {'lockedSafetyMode': false}}}",
+                                    "Payload": "{'context':{'client':{'clientName':'IOS_PRODUCER','clientVersion':'0.147.945','deviceMake':'Apple','deviceModel':'iPhone16,2','osName':'iPhone','osVersion':'18.3.2.22D82','hl':'en','gl':'US','timeZone':'UTC','utcOffsetMinutes':0},'request':{'internalExperimentFlags':[],'useSsl':true},'user':{'lockedSafetyMode':false}}}",
                                     "추출키": "visitorData"
                                 },
                                 {
-                                    "이름": "2단계: 데이터 요청 (Reel Watch)",
-                                    "주소": "https://youtubei.googleapis.com/youtubei/v1/reel/reel_item_watch?prettyPrint=false&key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8",
+                                    "이름": "2단계: 데이터 요청 (IOS_PRODUCER Player)",
+                                    "주소": "https://www.youtube.com/youtubei/v1/player?prettyPrint=false",
                                     "메서드": "POST",
                                     "헤더": {
-                                        "User-Agent": "com.google.ios.youtube/20.10.4 (iPhone16,2; U; CPU iOS 18_3_2 like Mac OS X;)",
-                                        "X-Goog-Api-Format-Version": "2",
-                                        "Referer": "https://www.youtube.com/",
-                                        "Origin": "https://www.youtube.com/",
-                                        "X-Youtube-Client-Version": "20.10.4",
-                                        "X-Youtube-Client-Name": "5",
-                                        "Content-Type": "application/json; charset=utf-8"
+                                        "User-Agent": "com.google.ios.youtubeproducer/0.147.945 (iPhone16,2; U; CPU iOS 18_3_2 like Mac OS X;)",
+                                        "X-Goog-Visitor-Id": "<<visitorData>>",
+                                        "X-YouTube-Client-Name": "92",
+                                        "X-YouTube-Client-Version": "0.147.945",
+                                        "Content-Type": "application/json",
+                                        "X-Goog-Api-Format-Version": "2"
                                     },
-                                    "Payload": "{'context':{'client':{'clientName':'IOS','clientVersion':'20.10.4','hl':'en','gl':'US','userAgent':'com.google.ios.youtube/20.10.4 (iPhone16,2; U; CPU iOS 18_3_2 like Mac OS X;)','timeZone':'Asia/Seoul','utcOffsetMinutes':540,'deviceMake':'Apple','deviceModel':'iPhone16,2','osName':'iPhone','osVersion':'18.3.2.22D82'}},'params':'CAUwAg==','playerRequest':{'videoId':'<<videoId>>'},'disablePlayerResponse':false}",
+                                    "Payload": "{'context':{'client':{'clientName':'IOS_PRODUCER','clientVersion':'0.147.945','visitorData':'<<visitorData>>','deviceMake':'Apple','deviceModel':'iPhone16,2','osName':'iPhone','osVersion':'18.3.2.22D82','hl':'<<hl>>','gl':'<<gl>>','timeZone':'UTC','utcOffsetMinutes':0},'request':{'internalExperimentFlags':[],'useSsl':true},'user':{'lockedSafetyMode':false}},'videoId':'<<videoId>>','contentCheckOk':true,'racyCheckOk':true}"
                                 }
                             ]
                         }
