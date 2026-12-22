@@ -12,13 +12,12 @@
 				"ko": "다음 사항이 개선 되었습니다.\n\n1.재생 및 검색시 앱 종료 문제 보완.\n\n2. 기타 오작동 문제 수정.\n\n\n\n문제가 생기면 항상 빨리 고치려고 노력중입니다. 여유를 가져주세요."
 			}
 		},
-    "공지":
-    {
-      "등록" : "26.08.16 1",
-      "메세지" : {
-    "all": "2026. 08. 16\n\nIf you are experiencing any issues while using the app (such as being unable to retrieve file information), please try updating to the latest version.\n\nIf the same issue persists after updating, please leave a review and we will take the necessary steps to resolve it.\n\nWe apologize for any inconvenience caused.",
-    "ko": "2026. 08. 16\n\n지구 사용에 불편함이 있으신분은 (파일 정보를 가져올 수 없다 등) 새로운 버전으로 업데이트 해보시기 바랍니다.\n\n또 한, 업데이트 후에도 같은 문제가 발생하면 리뷰를 남겨주시면 조치하겠습니다.\n\n 이용에 불편을 드려 죄송합니다."
-}
+        "공지": {
+            "등록": "26.12.22 1",
+            "메세지": {
+                "all": "2026. 08. 16\n\nIf you are experiencing any issues while using the app (such as being unable to retrieve file information), please try updating to the latest version.\n\nIf the same issue persists after updating, please leave a review and we will take the necessary steps to resolve it.\n\nWe apologize for any inconvenience caused.",
+                "ko": "2026. 12. 22\n\n지구 사용에 문제가 있는 분들은 업데이트 후 이용해 보시기 바랍니다."
+            }
     },
 		"환경":
 		{
